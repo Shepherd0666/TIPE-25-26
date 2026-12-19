@@ -1,2 +1,3 @@
 # TIPE-25-26
-TIPE MP
+
+Implémentation et étude de différentes stratégies autonomes appliquées aux aventuriers du rail
